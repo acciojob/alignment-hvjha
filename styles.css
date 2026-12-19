@@ -1,1 +1,62 @@
 /*  your css code here. If applicable */
+
+.middle {
+    width: 80%;
+    border: 1px solid black;
+    border-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.middle td {
+    border: 1px solid black;
+    padding: 1px;
+}
+
+#table-1 {
+    height: 50px;
+}
+
+#table-1 td {
+    width: 33.33%;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+#table-2 {
+    height: 100px;
+}
+
+#table-2 td {
+    height: 15px;
+}
+
+#table-3 {
+    height: 170px;
+}
+
+#table-3 td {
+    text-align: center;
+}
+
+#t-image img {
+    width: 190px;
+    height: 135px;
+}
+
+.green {
+    background-color: green;
+}
+
+.blue {
+    background-color: blue;
+}
+
+h3 {
+    text-align: center;
+}
